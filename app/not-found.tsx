@@ -5,8 +5,8 @@ export default function Notfound() {
     <div className={styles.container}>
       <dl>
         <dt className={styles.title}>ページが見つかりませんでした</dt>
-        <dd className="{styles.text">
-          あなたがアクセスしようよしたページは存在しません。
+        <dd className={styles.text}>
+          あなたがアクセスしようとしたページは存在しません。
           <br />
           URL を再度ご確認ください。
         </dd>
